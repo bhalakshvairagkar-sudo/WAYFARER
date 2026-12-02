@@ -31,3 +31,6 @@ Thumbs.db
 .vscode/
 *.iml
 
+# C++ OOP compiled artifacts
+cpp_oop/build/
+
